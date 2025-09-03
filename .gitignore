@@ -1,0 +1,34 @@
+# Java build output
+/bin/
+/build/
+/target/
+
+# IDE 관련 파일 (Eclipse, IntelliJ 등)
+/.classpath
+/.project
+/.settings/
+/.idea/
+/*.iml
+
+# Maven
+/logs/
+/.mvn/
+/pom.xml.tag
+/pom.xml.releaseBackup
+/pom.xml.versionsBackup
+/pom.xml.next
+/release.properties
+
+# Gradle
+.gradle/
+/build/
+
+# eGovFramework 관련 임시 파일 및 로그
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS별 파일
+.DS_Store
+Thumbs.db
